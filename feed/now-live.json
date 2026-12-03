@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:30:00Z",
+  "updatedAt": "2026-12-03T00:30:00Z",
   "events": [
     {
       "id": "mutated-public-events-2026-nov",
@@ -25,12 +25,12 @@
     }
   ],
   "season": {
-    "id": "season-26",
-    "number": 26,
-    "title": "Beware the Blood Moon",
-    "subtitle": "Halloween · The Slasher · Legacy Seasons debut",
-    "start": "2026-09-15T00:00:00-04:00",
-    "endEstimate": "2026-12-01T00:00:00-05:00"
+    "id": "season-27",
+    "number": 27,
+    "title": "You're S.P.E.C.I.A.L.",
+    "subtitle": "World Pets update · Legacy Season: City of Steel",
+    "start": "2026-12-01T10:00:00-05:00",
+    "endEstimate": null
   },
   "nukeCodes": {
     "label": "Nov 27 – Dec 3, 2026",
