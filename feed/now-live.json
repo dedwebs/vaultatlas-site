@@ -1,21 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-20T18:00:00Z",
+  "updatedAt": "2026-12-03T00:30:00Z",
   "events": [
-    {
-      "id": "gold-rush-2026-nov",
-      "title": "Gold Rush",
-      "start": "2026-11-19T12:00:00-05:00",
-      "end": "2026-11-23T12:00:00-05:00",
-      "blurb": "Bonus Gold Bullion window. Run your usual events and loot."
-    },
-    {
-      "id": "double-mutations-2026-nov",
-      "title": "Double Mutations",
-      "start": "2026-11-19T12:00:00-05:00",
-      "end": "2026-11-23T12:00:00-05:00",
-      "blurb": "Mutation effects are boosted while the window is open."
-    },
     {
       "id": "mutated-public-events-2026-nov",
       "title": "Mutated Public Events",
@@ -24,28 +10,35 @@
       "blurb": "Public events spawn in mutated form."
     },
     {
-      "id": "double-xp-weekend-2026-nov",
-      "title": "Double XP Weekend",
-      "start": "2026-11-26T12:00:00-05:00",
-      "end": "2026-11-30T12:00:00-05:00",
-      "blurb": "Experience gains are doubled for the weekend."
+      "id": "treasure-hunter-double-mutations-2026-12-03",
+      "title": "Treasure Hunter and Double Mutations",
+      "start": "2026-12-03T12:00:00-05:00",
+      "end": "2026-12-07T12:00:00-05:00",
+      "blurb": "Treasure Hunter runs alongside boosted mutation effects for the long weekend."
+    },
+    {
+      "id": "holiday-scorched-2026-12-15",
+      "title": "Holiday Scorched",
+      "start": "2026-12-15T12:00:00-05:00",
+      "end": "2026-12-29T12:00:00-05:00",
+      "blurb": "Festive Scorched event returns for two weeks."
     }
   ],
   "season": {
-    "id": "season-26",
-    "number": 26,
-    "title": "Beware the Blood Moon",
-    "subtitle": "Halloween · The Slasher · Legacy Seasons debut",
-    "start": "2026-09-15T00:00:00-04:00",
-    "endEstimate": "2026-12-01T00:00:00-05:00"
+    "id": "season-27",
+    "number": 27,
+    "title": "You're S.P.E.C.I.A.L.",
+    "subtitle": "World Pets update · Legacy Season: City of Steel",
+    "start": "2026-12-01T10:00:00-05:00",
+    "endEstimate": null
   },
   "nukeCodes": {
-    "label": "Nov 20 – Nov 26, 2026",
-    "validFrom": "2026-11-20T00:00:00Z",
-    "validTo": "2026-11-27T00:00:00Z",
-    "alpha": "45721821",
-    "bravo": "51798126",
-    "charlie": "05491289",
+    "label": "Nov 27 – Dec 3, 2026",
+    "validFrom": "2026-11-27T00:00:00Z",
+    "validTo": "2026-12-04T00:00:00Z",
+    "alpha": "37148779",
+    "bravo": "60715190",
+    "charlie": "46479683",
     "sources": [
       "https://nukaknights.com/",
       "https://fo76challenges.com/nuke-codes"
