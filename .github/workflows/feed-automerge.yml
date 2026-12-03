@@ -1,0 +1,64 @@
+name: Auto-merge feed updates
+
+# Merges the NOW LIVE routine's PR without a hand merge, but only when the PR
+# changes feed/now-live.json and nothing else, and the feed passes
+# validate_feed.py and feed_sanity.py. Joe's standing permission, Dec 3 2026.
+# Anything else stays a normal PR for Joe.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions: {}
+
+concurrency:
+  group: feed-automerge-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  automerge:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.ref == 'claude/feed-update' &&
+      github.event.pull_request.base.ref == 'main' &&
+      github.event.pull_request.user.login == github.repository_owner &&
+      !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Only feed/now-live.json changed
+        run: |
+          files=$(gh api "repos/${{ github.repository }}/pulls/$PR/files" --paginate --jq '.[].filename')
+          echo "$files"
+          if [ "$files" != "feed/now-live.json" ]; then
+            echo "PR touches more than the feed; leaving it for Joe."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install jsonschema==4.23.0
+      - name: Validate feed
+        run: python3 scripts/validate_feed.py
+      - name: Sanity check against main
+        run: |
+          git show origin/main:feed/now-live.json > "$RUNNER_TEMP/old.json"
+          python3 scripts/feed_sanity.py "$RUNNER_TEMP/old.json" feed/now-live.json
+      - name: Squash-merge at the checked SHA
+        run: gh pr merge "$PR" --repo "${{ github.repository }}" --squash --match-head-commit "$HEAD_SHA"
+      # Merges made with GITHUB_TOKEN don't fire push workflows, so start the
+      # Pages deploy by hand.
+      - name: Deploy Pages
+        run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref main
