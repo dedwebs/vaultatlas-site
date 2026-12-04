@@ -27,7 +27,7 @@ The Vault Atlas iOS app reads its NOW LIVE data (events, current season, weekly 
 
 https://dedwebs.github.io/vaultatlas-site/feed/now-live.json
 
-- **Who updates it:** a scheduled Claude routine opens a pull request with the new data. A human reviews and merges it; merging to `main` redeploys Pages.
+- **Who updates it:** a scheduled Claude routine opens a pull request from `claude/feed-update` with the new data. `.github/workflows/feed-automerge.yml` squash-merges it and redeploys Pages when the PR changes only `feed/now-live.json` and passes `validate_feed.py` and `feed_sanity.py` (newer `updatedAt`, same schema version, no expired nuke codes, https sources, size limits). Any other PR, or a feed that fails a check, waits for a human.
 - **Caching:** Pages sits behind a CDN and its cache headers cannot be changed. Expect a merged update to reach the app after about 10 minutes.
 - **Hosting:** `.nojekyll` keeps Jekyll from touching the file, and Pages serves `.json` as `application/json`.
 - **Schema:** `feed/now-live.schema.json` mirrors `LiveCommunityFeed.swift` in `dedwebs/VaultAtlas`. Dates are ISO8601 with offset, or `YYYY-MM-DD` (America/New_York midnight). Event `end`, season `endEstimate` and `nukeCodes.validTo` are exclusive.
