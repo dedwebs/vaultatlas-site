@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:21:01Z",
+  "updatedAt": "2026-12-04T06:30:00Z",
   "events": [
     {
       "id": "treasure-hunter-double-mutations-2026-12-03",
@@ -26,12 +26,12 @@
     "endEstimate": null
   },
   "nukeCodes": {
-    "label": "Nov 27 – Dec 3, 2026",
-    "validFrom": "2026-11-27T00:00:00Z",
-    "validTo": "2026-12-04T00:00:00Z",
-    "alpha": "37148779",
-    "bravo": "60715190",
-    "charlie": "46479683",
+    "label": "Dec 4 – Dec 10, 2026",
+    "validFrom": "2026-12-04T00:00:00Z",
+    "validTo": "2026-12-11T00:00:00Z",
+    "alpha": "87811875",
+    "bravo": "52407824",
+    "charlie": "23769267",
     "sources": [
       "https://nukaknights.com/",
       "https://fo76challenges.com/nuke-codes"
