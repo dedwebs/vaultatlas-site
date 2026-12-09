@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T06:30:00Z",
+  "updatedAt": "2026-12-09T12:30:00Z",
   "events": [
     {
       "id": "treasure-hunter-double-mutations-2026-12-03",
@@ -15,6 +15,20 @@
       "start": "2026-12-15T12:00:00-05:00",
       "end": "2026-12-29T12:00:00-05:00",
       "blurb": "Festive Scorched event returns for two weeks."
+    },
+    {
+      "id": "double-score-caps-double-mutations-2026-12-17",
+      "title": "Double SCORE, Caps-a-Plenty and Double Mutations",
+      "start": "2026-12-17T12:00:00-05:00",
+      "end": "2026-12-21T12:00:00-05:00",
+      "blurb": "Daily S.C.O.R.E. challenges, vendor caps and mutation effects are all boosted at once."
+    },
+    {
+      "id": "double-xp-2026-12-24",
+      "title": "Double XP Weekend",
+      "start": "2026-12-24T12:00:00-05:00",
+      "end": "2026-12-28T12:00:00-05:00",
+      "blurb": "Experience gains are doubled over the holiday weekend."
     }
   ],
   "season": {
