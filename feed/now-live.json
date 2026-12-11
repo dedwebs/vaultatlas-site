@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T18:20:53Z",
+  "updatedAt": "2026-12-11T06:25:00Z",
   "events": [
     {
       "id": "holiday-scorched-2026-12-15",
@@ -33,12 +33,12 @@
     "endEstimate": null
   },
   "nukeCodes": {
-    "label": "Dec 4 – Dec 10, 2026",
-    "validFrom": "2026-12-04T00:00:00Z",
-    "validTo": "2026-12-11T00:00:00Z",
-    "alpha": "87811875",
-    "bravo": "52407824",
-    "charlie": "23769267",
+    "label": "Dec 11 – Dec 17, 2026",
+    "validFrom": "2026-12-11T00:00:00Z",
+    "validTo": "2026-12-18T00:00:00Z",
+    "alpha": "48428717",
+    "bravo": "84728291",
+    "charlie": "39150256",
     "sources": [
       "https://nukaknights.com/",
       "https://fo76challenges.com/nuke-codes"
