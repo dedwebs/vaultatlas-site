@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:25:00Z",
+  "updatedAt": "2026-12-14T12:30:00Z",
   "events": [
     {
       "id": "holiday-scorched-2026-12-15",
@@ -22,6 +22,13 @@
       "start": "2026-12-24T12:00:00-05:00",
       "end": "2026-12-28T12:00:00-05:00",
       "blurb": "Experience gains are doubled over the holiday weekend."
+    },
+    {
+      "id": "gold-rush-2026-12-31",
+      "title": "Gold Rush",
+      "start": "2026-12-31T12:00:00-05:00",
+      "end": "2027-01-04T12:00:00-05:00",
+      "blurb": "Gold Rush bonus runs over the New Year weekend."
     }
   ],
   "season": {
